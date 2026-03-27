@@ -1,0 +1,11 @@
+a=float(input("enter a no :"))
+i=int(a)
+b=bin(i)
+o=oct(i)
+h=hex(i)
+
+print("decimal is ",a)
+print("integer is",i)
+print(f"binary is {format(i, 'b')}")
+print(f"octal is {format(i, 'o')}")
+print(f"hexadecimal is {format(i,'x')}")

@@ -1,0 +1,5 @@
+import numpy as np
+arr=np.array([[1,2],[3,4]])
+print("original array:",arr)
+falt=arr.flatten()
+print("flattened array:",falt)

@@ -1,0 +1,10 @@
+import numpy as np
+a=int(input("enter no of rows:"))
+b=int(input("enter no of colms:"))
+print(f"enter {a*b} elmts separated by spaces:")
+elmts=list(map(int,input().split()))
+matrix=np.array(elmts).reshape(a,b)
+print("matrix is:\n")
+print(matrix)
+flat=matrix.flatten().tolist()
+print("flattened list\n",flat)

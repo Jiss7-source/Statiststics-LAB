@@ -1,0 +1,11 @@
+import numpy as np
+a=np.array([1,2,3])
+b=np.array([4,5,6])
+inner=np.inner(a,b)
+out=np.outer(a,b)
+cro=np.cross(a,b)
+print("Vector A")
+print("Vector B")
+print("Inner Product:",inner)
+print("Outer Product:",out)
+print("Cross Product:",cro)
